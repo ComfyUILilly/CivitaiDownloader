@@ -1,3 +1,5 @@
 samples/
 dress_sample*.jpg
 civitai_token.txt
+download_queue.yml
+dress_scan*.json
